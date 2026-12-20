@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix CV. Nusa Lestari",
+  "description": "Website profil usaha dan katalog bibit tanaman CV. Nusa Lestari di Mojokerto, Jawa Timur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
