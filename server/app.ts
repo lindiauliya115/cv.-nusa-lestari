@@ -1,6 +1,6 @@
 import express, { Request, Response } from 'express';
 import { GoogleGenAI } from '@google/genai';
-import { buildNusaAiSystemInstruction } from './knowledge';
+import { buildNusaAiSystemInstruction } from './knowledge.ts';
 
 
 const app = express();

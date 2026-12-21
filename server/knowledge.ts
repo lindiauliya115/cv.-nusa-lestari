@@ -1,5 +1,5 @@
-import { PRODUCTS_DATA } from '../src/data/products';
-import { COMPANY_CONFIG } from '../src/data/company';
+import { PRODUCTS_DATA } from '../src/data/products.ts';
+import { COMPANY_CONFIG } from '../src/data/company.ts';
 
 /**
  * Builds the general-purpose system instruction, adding the product catalog only when relevant.
